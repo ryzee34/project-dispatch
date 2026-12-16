@@ -25,6 +25,60 @@ pub struct LiveLinks {
 pub struct App {
     pub store: Arc<Store>,
     pub live: Option<Arc<LiveLinks>>,
+    /// Public demo mode: nobody can acknowledge alerts, over REST or MCP.
+    pub read_only: bool,
+    /// Route scoring is the one CPU-heavy request: cap how many run at once
+    /// so a burst can't starve the engine on a small instance.
+    route_slots: Arc<tokio::sync::Semaphore>,
+}
+
+/// Concurrent route scorings allowed before new ones are turned away.
+pub const ROUTE_SLOTS: usize = 2;
+
+pub enum RouteFailure {
+    /// Every slot is busy; try again shortly.
+    Busy,
+    Bad(String),
+    Internal,
+}
+
+impl App {
+    pub fn new(store: Arc<Store>, live: Option<Arc<LiveLinks>>) -> Self {
+        Self {
+            store,
+            live,
+            read_only: false,
+            route_slots: Arc::new(tokio::sync::Semaphore::new(ROUTE_SLOTS)),
+        }
+    }
+
+    pub fn read_only(mut self, on: bool) -> Self {
+        self.read_only = on;
+        self
+    }
+
+    /// [`route_report`] off the async workers, within the concurrency cap.
+    pub async fn route(
+        &self,
+        from: String,
+        to: String,
+        fl: u32,
+        speed_kt: f64,
+        depart_in_min: u32,
+    ) -> Result<RouteReport, RouteFailure> {
+        let Ok(permit) = self.route_slots.clone().try_acquire_owned() else {
+            metrics::counter!("dispatch_route_busy_total").increment(1);
+            return Err(RouteFailure::Busy);
+        };
+        let store = self.store.clone();
+        tokio::task::spawn_blocking(move || {
+            let _permit = permit;
+            route_report(&store, &from, &to, fl, speed_kt, depart_in_min)
+        })
+        .await
+        .map_err(|_| RouteFailure::Internal)?
+        .map_err(RouteFailure::Bad)
+    }
 }
 
 fn norm(s: &str) -> String {

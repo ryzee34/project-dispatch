@@ -19,6 +19,10 @@ use tokio_tungstenite::tungstenite::Message;
 use tokio_util::sync::CancellationToken;
 
 async fn start() -> (String, Arc<Store>, CancellationToken) {
+    start_with(false).await
+}
+
+async fn start_with(read_only: bool) -> (String, Arc<Store>, CancellationToken) {
     let t0 = Clock::System.now();
     let store = Store::new(Clock::System, Mode::Live, EngineConfig::default(), 64);
     for f in synth::frames(t0, 0, 30) {
@@ -26,10 +30,7 @@ async fn start() -> (String, Arc<Store>, CancellationToken) {
     }
     store.cycle(true).await;
     let stop = CancellationToken::new();
-    let app = App {
-        store: store.clone(),
-        live: None,
-    };
+    let app = App::new(store.clone(), None).read_only(read_only);
     let state = AppState {
         app: app.clone(),
         max_ws_clients: 4,
@@ -257,6 +258,51 @@ async fn mcp_tools_answer_from_the_same_picture() {
     .structured_content
     .unwrap();
     assert_eq!(acked["acknowledged_by"], "claude");
+
+    client.cancel().await.ok();
+    stop.cancel();
+}
+
+#[tokio::test]
+async fn read_only_demo_refuses_acks_everywhere() {
+    let (addr, store, stop) = start_with(true).await;
+    let id = store.view().alerts[0].alert.id.clone();
+
+    let r = reqwest::Client::new()
+        .post(format!("http://{addr}/api/alerts/{id}/ack"))
+        .json(&json!({ "by": "someone" }))
+        .send()
+        .await
+        .unwrap();
+    assert_eq!(r.status().as_u16(), 403);
+    assert!(store.view().alerts.iter().all(|a| a.ack.is_none()));
+
+    // The WebSocket tells the console, which hides the ack buttons.
+    let (mut ws, _) = tokio_tungstenite::connect_async(format!("ws://{addr}/ws"))
+        .await
+        .unwrap();
+    let Some(Ok(Message::Text(hello))) = ws.next().await else {
+        panic!("no hello")
+    };
+    let hello: Value = serde_json::from_str(&hello).unwrap();
+    assert_eq!(hello["read_only"], true);
+
+    // MCP lists only the read-only tools, and reading still works.
+    let transport = StreamableHttpClientTransport::from_config(
+        StreamableHttpClientTransportConfig::with_uri(format!("http://{addr}/mcp")),
+    );
+    let client = ClientConfig::default().serve(transport).await.unwrap();
+    let tools = client.list_all_tools().await.unwrap();
+    assert_eq!(tools.len(), 6);
+    assert!(tools.iter().all(|t| t.name != "acknowledge_alert"));
+    let params = CallToolRequestParams::new("acknowledge_alert")
+        .with_arguments(serde_json::from_value(json!({ "alert_id": id, "note": "x" })).unwrap());
+    assert!(client.call_tool(params).await.is_err());
+    let ov = client
+        .call_tool(CallToolRequestParams::new("ops_overview"))
+        .await
+        .unwrap();
+    assert!(ov.structured_content.is_some());
 
     client.cancel().await.ok();
     stop.cancel();

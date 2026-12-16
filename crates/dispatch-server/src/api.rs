@@ -192,6 +192,12 @@ async fn ack(
     Path(id): Path<String>,
     Json(b): Json<AckBody>,
 ) -> Result<Json<ops::AlertView>, ApiError> {
+    if s.app.read_only {
+        return Err(ApiError(
+            StatusCode::FORBIDDEN,
+            "this demo is read-only; run your own server to acknowledge alerts".into(),
+        ));
+    }
     let by = b.by.unwrap_or_else(|| "dispatcher".into());
     if by.len() > 64 || b.note.as_ref().is_some_and(|n| n.len() > 500) {
         return Err(bad("by is at most 64 characters and note at most 500"));
@@ -264,27 +270,27 @@ async fn route(
     State(s): State<AppState>,
     Query(q): Query<RouteQuery>,
 ) -> Result<Json<ops::RouteReport>, ApiError> {
-    let store = s.app.store.clone();
-    // Scoring ~20 candidate routes is a few ms of CPU: keep it off the async workers.
-    tokio::task::spawn_blocking(move || {
-        ops::route_report(
-            &store,
-            &q.from,
-            &q.to,
+    s.app
+        .route(
+            q.from,
+            q.to,
             q.fl.unwrap_or(360),
             q.speed.unwrap_or(450.0),
             q.depart_in.unwrap_or(0).min(360),
         )
-    })
-    .await
-    .map_err(|_| {
-        ApiError(
-            StatusCode::INTERNAL_SERVER_ERROR,
-            "route scoring failed".into(),
-        )
-    })?
-    .map(Json)
-    .map_err(bad)
+        .await
+        .map(Json)
+        .map_err(|e| match e {
+            ops::RouteFailure::Busy => ApiError(
+                StatusCode::SERVICE_UNAVAILABLE,
+                "route scoring is busy; try again in a moment".into(),
+            ),
+            ops::RouteFailure::Bad(m) => bad(m),
+            ops::RouteFailure::Internal => ApiError(
+                StatusCode::INTERNAL_SERVER_ERROR,
+                "route scoring failed".into(),
+            ),
+        })
 }
 
 async fn health(State(s): State<AppState>) -> Json<ops::Health> {

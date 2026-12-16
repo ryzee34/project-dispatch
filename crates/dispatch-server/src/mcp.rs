@@ -102,10 +102,12 @@ pub struct AlertList {
 #[tool_router]
 impl DispatchMcp {
     pub fn new(app: App) -> Self {
-        Self {
-            app,
-            tool_router: Self::tool_router(),
+        let mut tool_router = Self::tool_router();
+        if app.read_only {
+            // A public demo lists only tools that can't change the board.
+            tool_router.remove_route("acknowledge_alert");
         }
+        Self { app, tool_router }
     }
 
     #[tool(
@@ -217,20 +219,21 @@ impl DispatchMcp {
         &self,
         Parameters(a): Parameters<RouteArgs>,
     ) -> Result<Json<ops::RouteReport>, String> {
-        let store = self.app.store.clone();
-        tokio::task::spawn_blocking(move || {
-            ops::route_report(
-                &store,
-                &a.from,
-                &a.to,
+        self.app
+            .route(
+                a.from,
+                a.to,
                 a.cruise_fl.unwrap_or(360),
                 a.speed_kt.unwrap_or(450.0),
                 a.depart_in_min.unwrap_or(0).min(360),
             )
-        })
-        .await
-        .map_err(|_| "route scoring failed".to_string())?
-        .map(Json)
+            .await
+            .map(Json)
+            .map_err(|e| match e {
+                ops::RouteFailure::Busy => "route scoring is busy; try again in a moment".into(),
+                ops::RouteFailure::Bad(m) => m,
+                ops::RouteFailure::Internal => "route scoring failed".into(),
+            })
     }
 
     #[tool(

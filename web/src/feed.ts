@@ -23,6 +23,8 @@ export type State = {
   horizonMin: number;
   lastTraffic: number;
   liveError: string | null;
+  /** The server refuses acknowledgements (public demo). */
+  readOnly: boolean;
   version: number;
 };
 
@@ -64,6 +66,7 @@ export class Feed {
     horizonMin: 30,
     lastTraffic: 0,
     liveError: null,
+    readOnly: false,
     version: 0,
   };
   private listeners = new Set<() => void>();
@@ -147,6 +150,7 @@ export class Feed {
         if (this.fallbackTimer) window.clearTimeout(this.fallbackTimer);
         s.source = { kind: "live", mode: m.mode };
         s.horizonMin = m.horizon_min;
+        s.readOnly = m.read_only ?? false;
         s.flights = new Map();
         this.setTime(m.t);
         break;

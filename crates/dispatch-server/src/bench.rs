@@ -171,10 +171,7 @@ pub async fn run(sizes: &[usize], iterations: usize, ws_clients: usize) -> anyho
     let store = Store::new(Clock::System, Mode::Live, cfg.clone(), 256);
     let stop = tokio_util::sync::CancellationToken::new();
     let state = crate::api::AppState {
-        app: crate::ops::App {
-            store: store.clone(),
-            live: None,
-        },
+        app: crate::ops::App::new(store.clone(), None),
         max_ws_clients: ws_clients + 10,
         stop: stop.clone(),
         metrics: None,

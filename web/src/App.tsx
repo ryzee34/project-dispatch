@@ -48,7 +48,7 @@ export function App() {
               />
             )}
             {tab === "route" && <RouteCheck state={state} onRoute={setRoute} />}
-            {tab === "copilot" && <Copilot />}
+            {tab === "copilot" && <Copilot readOnly={state.readOnly} />}
           </div>
           <footer className="foot small dim">
             Decision support demo on public data (adsb.lol, airplanes.live, aviationweather.gov). Not for operational use.{" "}
