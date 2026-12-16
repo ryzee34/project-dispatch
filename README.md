@@ -76,7 +76,7 @@ the console in `web/` is react 19 with a canvas map on a lambert conformal conic
 - **every feed degrades on its own.** each upstream has its own breaker and rate limit. a 200 with an unparseable body counts as a failure. `/api/health` and the console's feed lights show ok / degraded / down from each feed's age and failure streak, and `/readyz` turns ready only once traffic and SIGMETs have both landed once.
 - **alerts are stable.** an alert clears only after 3 missed cycles, ETA jitter under 3 min doesn't count as an update, and an acknowledged alert reopens if it escalates.
 - **copy on write.** flights and alerts are shared as `Arc`s and the published view is swapped atomically (`arc-swap`), so readers never block the engine.
-- **tested end to end.** unit tests in each crate, wiremock tests for retries and breakers, and e2e tests that boot the server on synthetic data and check REST, the websocket message order, deltas, acks, the client cap and the MCP tools through a real MCP client.
+- **tested end to end.** unit tests in each crate, parser tests against real responses captured from every feed (`fixtures/raw`), wiremock tests for retries and breakers, and e2e tests that boot the server on synthetic data and check REST, the websocket message order, deltas, acks, the client cap and the MCP tools through a real MCP client.
 
 ## claude as copilot
 
@@ -122,7 +122,7 @@ everything runs on free tiers:
 
 - **server**: `render.yaml` is a render blueprint for a free docker web service. free instances sleep after 15 idle minutes and take about a minute to wake, which is why the console has an offline mode.
 - **console**: the `Pages` workflow builds `web/` to github pages. set the repo variable `DISPATCH_API_URL` to the render url to make it live.
-- **data**: the `Record live data` workflow polls the real feeds from an actions runner, saves raw responses as parser fixtures, and bakes the replay the console plays offline.
+- **data**: the `Record live data` workflow polls the real feeds from an actions runner for 10 minutes, keeps the raw responses, and bakes the replay the console plays offline. it pushes to a `live-data` branch so a new recording lands by pull request. the bundled replay is real traffic and weather from 2026-12-16 around 07Z.
 
 ## data and limits
 

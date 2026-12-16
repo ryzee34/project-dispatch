@@ -87,6 +87,17 @@ impl HazardKind {
             Self::Other => "other",
         }
     }
+
+    /// Words for summaries: "severe convective", "moderate wind shear".
+    pub fn words(self) -> &'static str {
+        match self {
+            Self::Ifr => "IFR",
+            Self::MountainObscuration => "mountain obscuration",
+            Self::WindShear => "wind shear",
+            Self::SurfaceWind => "surface wind",
+            k => k.as_str(),
+        }
+    }
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]

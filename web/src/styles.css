@@ -209,6 +209,11 @@ a { color: var(--magenta); }
 .tools { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; margin: 0; }
 .tools li { border: 1px solid var(--magenta); color: var(--magenta); padding: 0 6px; }
 
+/* The strap line goes first when the status row needs the room. */
+@media (max-width: 1640px) {
+  .sub { display: none; }
+}
+
 @media (max-width: 860px) {
   .app { height: auto; min-height: 100%; }
   .app > main { grid-template-columns: 1fr; }

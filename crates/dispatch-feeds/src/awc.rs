@@ -135,8 +135,14 @@ fn airsigmet(r: &Value) -> Option<Hazard> {
     .max()
     .unwrap_or(60_000);
     if source == HazardSource::ConvectiveSigmet {
-        // "TOPS ABV FL450": nobody flies over a line of storms by a few hundred feet.
-        ceiling = ceiling.max(60_000);
+        // The reported altitude is the storm tops, and nobody clears a line of
+        // storms by a few hundred feet: keep a 5,000 ft overflight buffer.
+        // Tops at or above FL450 ("TOPS ABV FL450") cover everything.
+        ceiling = if ceiling >= 45_000 {
+            60_000
+        } else {
+            ceiling + 5_000
+        };
     }
     if ceiling <= floor {
         ceiling = 60_000;
@@ -221,11 +227,15 @@ fn gairmet(r: &Value) -> Option<Hazard> {
         _ => altitude_ft(r.get(k), 1000.0).unwrap_or(default),
     };
     let floor = level("base", "fzlbase", 0);
-    let mut ceiling = level(
-        "top",
-        "fzltop",
-        if hz == "TURB-LO" { 18_000 } else { 45_000 },
-    );
+    // Products without a top: TURB-LO stops at FL180, and low-level wind
+    // shear is "below 2000 ft AGL", which we have no terrain for, so allow up
+    // to 8,000 ft MSL to cover high-elevation airports.
+    let default_top = match hz.as_str() {
+        "TURB-LO" => 18_000,
+        "LLWS" => 8_000,
+        _ => 45_000,
+    };
+    let mut ceiling = level("top", "fzltop", default_top);
     if ceiling <= floor {
         ceiling = floor.max(18_000) + 1_000;
     }

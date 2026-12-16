@@ -142,7 +142,7 @@ export function AlertBoard({
             onClick={() => onPick(a)}
           >
             <span className="eta mono">{a.eta_min === 0 ? "NOW" : `${a.eta_min}m`}</span>
-            <span className="who mono">{a.callsign ?? a.hex}</span>
+            <span className="who mono">{a.callsign ?? a.hex.toUpperCase()}</span>
             <span className="what">
               <i style={{ background: a.cause.type === "squawk" ? C.magenta : hazardColor(a.kind) }} />
               <b>{a.cause.type === "squawk" ? a.cause.code : `${SEV[a.severity]} ${KIND[a.kind] ?? a.kind}`}</b>
