@@ -448,16 +448,17 @@ pub fn assess(ac: &Aircraft, idx: &HazardIndex, now: Timestamp, cfg: &EngineConf
             entry: pt.pos,
             entry_alt_ft: pt.alt_ft,
             summary: format!(
-                "{name} {} {count} pilot report{} of {} {} near {}",
-                if pt.minute == 0 {
-                    "is passing".to_string()
-                } else {
-                    format!("passes in {} min", pt.minute)
-                },
+                "{name} {} {count} pilot report{} of {} {} near {}{}",
+                if pt.minute == 0 { "is passing" } else { "passes" },
                 if count == 1 { "" } else { "s" },
                 sev.as_str(),
                 kind.words(),
-                flight_level(pt.alt_ft)
+                flight_level(pt.alt_ft),
+                if pt.minute == 0 {
+                    String::new()
+                } else {
+                    format!(" in {} min", pt.minute)
+                },
             ),
             cause: AlertCause::Pireps {
                 count,
