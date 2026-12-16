@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all --check
+      - run: cargo clippy --all-targets --locked -- -D warnings
+      - run: cargo test --locked
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  # Release-build latency numbers on a stock runner, written to the job
+  # summary so every change to the engine shows its cost.
+  bench:
+    runs-on: ubuntu-latest
+    needs: rust
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --locked
+      - run: ./target/release/dispatchd bench --flights 1000,5000,10000 --iterations 20 --ws-clients 100 | tee bench.md
+      - run: cat bench.md >> "$GITHUB_STEP_SUMMARY"
+
+  # The image Render runs: build it, start it on synthetic data, and wait
+  # for /readyz.
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t dispatchd .
+      - run: |
+          docker run -d --name d -p 8080:8080 dispatchd \
+            sh -c 'dispatchd synth --out /tmp/s.ndjson.gz && dispatchd serve --replay /tmp/s.ndjson.gz'
+          for i in $(seq 1 30); do
+            curl -fsS localhost:8080/readyz && exit 0
+            sleep 1
+          done
+          docker logs d
+          exit 1

@@ -1,0 +1,50 @@
+name: Record live data
+
+# The live feeds (adsb.lol, airplanes.live, OpenSky, aviationweather.gov)
+# are polled from a runner for a few minutes. The raw first response of each
+# feed becomes a parser fixture, and the recording is baked into the replay
+# the console plays while the free-tier server sleeps.
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: Minutes to record
+        default: "10"
+      publish:
+        description: Commit the recording and replay.json to main
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --locked
+      - name: Record
+        run: |
+          mkdir -p recordings fixtures/raw
+          ./target/release/dispatchd record --minutes "${{ inputs.minutes }}" \
+            --out recordings/latest.ndjson.gz --raw-dir fixtures/raw
+      - name: Bake the console replay
+        run: ./target/release/dispatchd export --recording recordings/latest.ndjson.gz --out web/public/replay.json --every-s 30 --max-frames 40
+      - uses: actions/upload-artifact@v7
+        with:
+          name: recording-${{ github.run_id }}
+          path: |
+            recordings/latest.ndjson.gz
+            fixtures/raw/
+            web/public/replay.json
+      - name: Publish
+        if: ${{ inputs.publish }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recordings/latest.ndjson.gz fixtures/raw web/public/replay.json
+          git commit -m "Live recording $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push

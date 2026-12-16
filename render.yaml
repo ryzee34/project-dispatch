@@ -1,0 +1,23 @@
+# Render Blueprint: one free web service. Free instances sleep after 15 idle
+# minutes; the console plays its bundled recording until the socket opens.
+services:
+  - type: web
+    name: project-dispatch
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      # The console on GitHub Pages; RENDER_EXTERNAL_HOSTNAME is allowed for /mcp automatically.
+      - key: CORS_ORIGINS
+        value: https://ryzee34.github.io
+      # A free instance has a tenth of a CPU: poll a little slower and keep rayon to one thread.
+      - key: ADSB_CYCLE_S
+        value: "60"
+      - key: ENGINE_TICK_S
+        value: "10"
+      - key: RAYON_NUM_THREADS
+        value: "1"
+      - key: MAX_WS_CLIENTS
+        value: "200"

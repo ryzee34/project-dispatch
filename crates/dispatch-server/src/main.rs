@@ -98,7 +98,7 @@ struct ServeArgs {
     #[arg(long, env = "MAX_WS_CLIENTS", default_value_t = 500)]
     max_ws_clients: usize,
     /// Engine tick when no new data arrives, seconds.
-    #[arg(long, default_value_t = 5)]
+    #[arg(long, env = "ENGINE_TICK_S", default_value_t = 5)]
     engine_tick_s: u64,
     #[command(flatten)]
     feeds: FeedArgs,
