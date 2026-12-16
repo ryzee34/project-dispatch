@@ -1,0 +1,702 @@
+icao,iata,name,lat,lon,elev_ft,size
+CAJ4,YAA,Anahim Lake Airport,52.4515,-125.3038,3635,m
+CAT4,XQU,Qualicum Beach Airport,49.3375,-124.3931,191,m
+CBBC,ZEL,Bella Bella (Campbell Island) Airport,52.185,-128.157,141,m
+CYAG,YAG,Fort Frances Municipal Airport,48.6557,-93.4435,1125,m
+CYAM,YAM,Sault Ste Marie Airport,46.4832,-84.5085,630,m
+CYAQ,XKS,Kasabonika Airport,53.5247,-88.6428,672,m
+CYAV,,Winnipeg / St. Andrews Airport,50.0564,-97.0325,760,m
+CYAY,YAY,St. Anthony Airport,51.3919,-56.0832,108,m
+CYAZ,YAZ,Tofino / Long Beach Airport,49.0798,-125.7756,80,m
+CYBC,YBC,Baie-Comeau Airport,49.1325,-68.2044,71,m
+CYBD,QBC,Bella Coola Airport,52.3875,-126.596,117,m
+CYBF,YBY,Bonnyville Airport,54.3042,-110.744,1836,m
+CYBG,YBG,Saguenay-Bagotville Airport,48.3301,-70.992,522,m
+CYBK,YBK,Baker Lake Airport,64.2989,-96.0778,59,m
+CYBL,YBL,Campbell River Airport,49.9508,-125.271,346,m
+CYBR,YBR,Brandon Municipal Airport,49.91,-99.9519,1343,m
+CYBX,YBX,Lourdes-de-Blanc-Sablon Airport,51.4436,-57.1853,121,m
+CYCB,YCB,Cambridge Bay Airport,69.1081,-105.138,90,m
+CYCD,YCD,Nanaimo Airport,49.055,-123.8699,92,m
+CYCG,YCG,Castlegar/West Kootenay Regional Airport,49.2964,-117.632,1624,m
+CYDA,YDA,Dawson City Airport,64.0431,-139.128,1215,m
+CYDF,YDF,Deer Lake Airport,49.2082,-57.3961,72,m
+CYDN,YDN,Dauphin Barker Airport,51.1008,-100.052,999,m
+CYEG,YEG,Edmonton International Airport,53.3097,-113.58,2373,l
+CYEV,YEV,Inuvik Mike Zubko Airport,68.3042,-133.483,224,m
+CYFB,YFB,Iqaluit Airport,63.7564,-68.5558,110,m
+CYFC,YFC,Fredericton International Airport,45.8687,-66.5299,68,m
+CYFS,YFS,Fort Simpson Airport,61.7602,-121.237,555,m
+CYGL,YGL,La Grande Rivière Airport,53.6253,-77.7042,639,m
+CYGP,YGP,Michel-Pouliot Gaspé Airport,48.7749,-64.4819,112,m
+CYGR,YGR,Îles-de-la-Madeleine Airport,47.4252,-61.7786,35,m
+CYGV,YGV,Havre-Saint-Pierre Airport,50.2819,-63.6114,124,m
+CYGW,YGW,Kuujjuarapik Airport,55.2819,-77.7653,34,m
+CYHM,YHM,John C. Munro Hamilton International Airport,43.1713,-79.9294,780,l
+CYHU,YHU,Montréal / Saint-Hubert Metropolitan Airport,45.5175,-73.4169,90,m
+CYHY,YHY,Hay River / Merlyn Carter Airport,60.8397,-115.783,541,m
+CYHZ,YHZ,Halifax / Stanfield International Airport,44.8808,-63.5086,477,l
+CYIF,YIF,St Augustin Airport,51.2117,-58.6583,20,m
+CYIV,YIV,Island Lake Airport,53.8572,-94.6536,770,m
+CYKA,YKA,Kamloops John Moose Fulton Field Regional Airport,50.703,-120.4486,1133,m
+CYKF,YKF,Region of Waterloo International Airport,43.4608,-80.3786,1054,m
+CYKL,YKL,Schefferville Airport,54.8053,-66.8053,1709,m
+CYLL,YLL,Lloydminster Airport,53.3092,-110.073,2193,m
+CYLS,YLK,Barrie-Lake Simcoe Regional Airport,44.4851,-79.5547,972,m
+CYLW,YLW,Kelowna International Airport,49.9561,-119.378,1421,l
+CYMM,YMM,Fort McMurray International Airport,56.6533,-111.222,1211,m
+CYMO,YMO,Moosonee Airport,51.2911,-80.6078,30,m
+CYMT,YMT,Chapais Airport,49.7719,-74.5281,1270,m
+CYMX,YMX,Montreal Mirabel International Airport,45.6795,-74.0387,270,m
+CYNA,YNA,Natashquan Airport,50.1901,-61.789,39,m
+CYND,YND,Ottawa / Gatineau Airport,45.5217,-75.5636,211,m
+CYNL,YNL,Points North Landing Airport,58.2767,-104.082,1605,m
+CYOJ,YOJ,High Level Airport,58.6214,-117.165,1110,m
+CYOW,YOW,Ottawa Macdonald-Cartier International Airport,45.3225,-75.6692,374,l
+CYPA,YPA,Prince Albert Glass Field,53.2142,-105.673,1405,m
+CYPE,YPE,Peace River Airport,56.2269,-117.447,1873,m
+CYPK,,Pitt Meadows Regional Airport,49.2149,-122.7093,11,m
+CYPL,YPL,Pickle Lake Airport,51.4464,-90.2142,1267,m
+CYPN,YPN,Port-Menier Airport,49.8364,-64.2886,167,m
+CYPQ,YPQ,Peterborough Regional Airport,44.2323,-78.3621,628,m
+CYPR,YPR,Prince Rupert Airport,54.2861,-130.445,116,m
+CYPW,YPW,Powell River Airport,49.8342,-124.5,425,m
+CYPX,YPX,Puvirnituq Airport,60.0506,-77.2869,74,m
+CYPY,YPY,Fort Chipewyan Airport,58.7672,-111.117,761,m
+CYPZ,YPZ,Burns Lake Airport,54.3764,-125.951,2343,m
+CYQA,YQA,Muskoka Airport,44.9754,-79.3065,925,m
+CYQB,YQB,Quebec Jean Lesage International Airport,46.7911,-71.3933,244,l
+CYQD,YQD,The Pas Airport,53.9714,-101.091,887,m
+CYQG,YQG,Windsor International Airport,42.2756,-82.9556,622,l
+CYQH,YQH,Watson Lake Airport,60.1168,-128.822,2255,m
+CYQK,YQK,Kenora Airport,49.7883,-94.3631,1332,m
+CYQL,YQL,Lethbridge County Airport,49.6303,-112.8,3048,m
+CYQM,YQM,Greater Moncton Roméo LeBlanc International Airport,46.1132,-64.6772,232,m
+CYQN,YQN,Nakina Airport,50.1828,-86.6964,1057,m
+CYQQ,YQQ,Comox Valley International Airport / CFB Comox,49.7108,-124.887,84,m
+CYQR,YQR,Regina International Airport,50.4319,-104.6609,1894,m
+CYQT,YQT,Thunder Bay International Airport,48.3719,-89.3239,653,m
+CYQU,YQU,Grande Prairie Airport,55.1797,-118.885,2195,m
+CYQX,YQX,Gander International Airport,48.9363,-54.5677,496,m
+CYQY,YQY,Sydney / J.A. Douglas McCurdy Airport,46.1611,-60.0498,203,m
+CYQZ,YQZ,Quesnel Airport,53.0261,-122.51,1789,m
+CYRB,YRB,Resolute Bay Airport,74.7169,-94.9694,215,m
+CYRJ,YRJ,Roberval Airport,48.5197,-72.2657,586,m
+CYRL,YRL,Red Lake Airport,51.0669,-93.7931,1265,m
+CYRT,YRT,Rankin Inlet Airport,62.8114,-92.1158,94,m
+CYSB,YSB,Sudbury Airport,46.625,-80.7989,1141,m
+CYSF,YSF,Stony Rapids Airport,59.2503,-105.841,805,m
+CYSJ,YSJ,Saint John Airport,45.3161,-65.8903,357,m
+CYSM,YSM,Fort Smith Airport,60.0203,-111.962,671,m
+CYSN,YCM,Niagara District Airport,43.1916,-79.1717,321,m
+CYTH,YTH,Thompson Airport,55.8011,-97.8642,729,m
+CYTS,YTS,Timmins/Victor M. Power,48.5697,-81.3767,967,m
+CYTZ,YTZ,Billy Bishop Toronto City Airport,43.6279,-79.3955,252,m
+CYUL,YUL,Montreal / Pierre Elliott Trudeau International Airport,45.4678,-73.7423,118,l
+CYUX,YUX,Hall Beach Airport,68.7761,-81.2425,30,m
+CYUY,YUY,Rouyn Noranda Airport,48.2061,-78.8356,988,m
+CYVB,YVB,Bonaventure Airport,48.0711,-65.4603,123,m
+CYVC,YVC,La Ronge Airport,55.1514,-105.262,1242,m
+CYVO,YVO,Val-d'Or Airport,48.0533,-77.7828,1107,m
+CYVP,YVP,Kuujjuaq Airport,58.0961,-68.4269,129,m
+CYVQ,YVQ,Norman Wells Airport,65.2816,-126.798,238,m
+CYVR,YVR,Vancouver International Airport,49.1939,-123.184,14,l
+CYVV,YVV,Wiarton Airport,44.7458,-81.1072,729,m
+CYWG,YWG,Winnipeg / James Armstrong Richardson International Airport,49.91,-97.2399,783,l
+CYWK,YWK,Wabush Airport,52.9219,-66.8644,1808,m
+CYWL,YWL,Williams Lake Airport,52.1831,-122.054,3085,m
+CYXC,YXC,Cranbrook/Canadian Rockies International Airport,49.6108,-115.782,3082,m
+CYXE,YXE,Saskatoon John G. Diefenbaker International Airport,52.1707,-106.7008,1653,l
+CYXH,YXH,Medicine Hat Regional Airport,50.0189,-110.721,2352,m
+CYXJ,YXJ,Fort St John / North Peace Regional Airport,56.2381,-120.74,2280,m
+CYXL,YXL,Sioux Lookout Airport,50.1139,-91.9053,1258,m
+CYXS,YXS,Prince George (International) Airport,53.8843,-122.6666,2267,m
+CYXT,YXT,Northwest Regional Airport Terrace-Kitimat,54.4685,-128.576,713,m
+CYXU,YXU,London International Airport,43.0328,-81.149,912,m
+CYXX,YXX,Abbotsford International Airport,49.0253,-122.361,195,m
+CYXY,YXY,Whitehorse / Erik Nielsen International Airport,60.7085,-135.0657,2317,m
+CYYB,YYB,North Bay Jack Garland Airport,46.3636,-79.4228,1215,m
+CYYC,YYC,Calgary International Airport,51.1188,-114.0099,3557,l
+CYYD,YYD,Smithers Airport,54.8247,-127.183,1712,m
+CYYE,YYE,Fort Nelson Airport,58.8364,-122.597,1253,m
+CYYF,YYF,Penticton Regional Airport,49.4631,-119.602,1129,m
+CYYG,YYG,Charlottetown Airport,46.2889,-63.1252,160,m
+CYYJ,YYJ,Victoria International Airport,48.6472,-123.4278,63,l
+CYYL,YYL,Lynn Lake Airport,56.8639,-101.076,1170,m
+CYYQ,YYQ,Churchill Airport,58.7392,-94.065,94,m
+CYYR,YYR,Goose Bay Airport,53.3192,-60.4258,160,m
+CYYT,YYT,St. John's International Airport,47.6186,-52.7519,461,l
+CYYY,YYY,Mont Joli Airport,48.6086,-68.2081,172,m
+CYYZ,YYZ,Toronto Pearson International Airport,43.6759,-79.6294,569,l
+CYZF,YZF,Yellowknife International Airport,62.4628,-114.44,675,m
+CYZP,YZP,Sandspit Airport,53.2543,-131.814,21,m
+CYZS,YZS,Coral Harbour Airport,64.1933,-83.3594,210,m
+CYZT,YZT,Port Hardy Airport,50.6806,-127.367,71,m
+CYZU,YZU,Whitecourt Airport,54.1439,-115.787,2567,m
+CYZV,YZV,Sept-Îles Airport,50.2233,-66.2656,180,m
+CZBF,ZBF,Bathurst Airport,47.6297,-65.7389,193,m
+CZMT,ZMT,Masset Airport,54.0275,-132.125,25,m
+CZSJ,ZSJ,Sandy Lake Airport,53.0642,-93.3444,951,m
+KABE,ABE,Lehigh Valley International Airport,40.6518,-75.4428,393,m
+KABI,ABI,Abilene Regional Airport,32.4113,-99.6819,1791,m
+KABQ,ABQ,Albuquerque International Sunport,35.04,-106.6089,5355,l
+KABR,ABR,Aberdeen Regional Airport,45.4491,-98.4218,1302,m
+KABY,ABY,Southwest Georgia Regional Airport,31.5329,-84.1962,197,m
+KACK,ACK,Nantucket Memorial Airport,41.2531,-70.0602,47,m
+KACT,ACT,Waco Regional Airport,31.6113,-97.2305,516,m
+KACV,ACV,California Redwood Coast-Humboldt County Airport,40.9781,-124.109,221,m
+KACY,ACY,Atlantic City International Airport,39.4562,-74.5775,75,m
+KAEX,AEX,Alexandria International Airport,31.3258,-92.5467,89,m
+KAGS,AGS,Augusta Regional At Bush Field,33.3699,-81.9645,144,m
+KAIA,AIA,Alliance Municipal Airport,42.0525,-102.804,3931,m
+KALB,ALB,Albany International Airport,42.7483,-73.8017,285,l
+KALO,ALO,Waterloo Regional Airport,42.5571,-92.4003,873,m
+KALS,ALS,San Luis Valley Regional Airport/Bergman Field,37.4349,-105.867,7539,m
+KALW,ALW,Walla Walla Regional Airport,46.0949,-118.288,1194,m
+KAMA,AMA,Rick Husband Amarillo International Airport,35.2179,-101.7064,3607,m
+KAOO,AOO,Altoona Blair County Airport,40.2964,-78.32,1503,m
+KAPF,APF,Naples Municipal Airport,26.1526,-81.7753,8,m
+KAPN,APN,Alpena County Regional Airport,45.0781,-83.5603,690,m
+KART,ART,Watertown International Airport,43.9919,-76.0217,325,m
+KASE,ASE,Aspen-Pitkin County Airport (Sardy Field),39.2232,-106.869,7820,m
+KATL,ATL,Hartsfield Jackson Atlanta International Airport,33.6367,-84.4281,1026,l
+KATW,ATW,Appleton International Airport,44.2585,-88.519,918,m
+KATY,ATY,Watertown Regional Airport,44.914,-97.1547,1749,m
+KAUG,AUG,Augusta State Airport,44.3206,-69.7973,352,m
+KAUS,AUS,Austin Bergstrom International Airport,30.1975,-97.662,542,l
+KAVL,AVL,Asheville Regional Airport,35.4355,-82.5419,2165,m
+KAVP,AVP,Wilkes-Barre/Scranton International Airport,41.3371,-75.7242,962,m
+KAWO,,Arlington Municipal Airport,48.1614,-122.1584,142,m
+KAZO,AZO,Kalamazoo/Battle Creek International Airport,42.2321,-85.5496,874,m
+KBBG,BKG,Branson Airport,36.5321,-93.2005,1302,m
+KBDL,BDL,Bradley International Airport,41.9386,-72.688,173,l
+KBED,BED,Laurence G Hanscom Field,42.47,-71.289,133,m
+KBFD,BFD,Bradford Regional Airport,41.8031,-78.6401,2143,m
+KBFF,BFF,Western Neb. Rgnl/William B. Heilig Airport,41.874,-103.596,3967,m
+KBFI,BFI,King County International Airport - Boeing Field,47.527,-122.2999,21,m
+KBFL,BFL,Meadows Field,35.4336,-119.057,510,m
+KBGM,BGM,Greater Binghamton/Edwin A Link field,42.2087,-75.9798,1636,m
+KBGR,BGR,Bangor International Airport,44.8064,-68.8267,192,m
+KBHB,BHB,Hancock County-Bar Harbor Airport,44.45,-68.3615,83,m
+KBHM,BHM,Birmingham-Shuttlesworth International Airport,33.5629,-86.7507,650,l
+KBIH,BIH,Eastern Sierra Regional Airport,37.3731,-118.364,4124,m
+KBIL,BIL,Billings Logan International Airport,45.8089,-108.5412,3652,m
+KBIS,BIS,Bismarck Municipal Airport,46.7727,-100.7469,1661,m
+KBKW,BKW,Raleigh County Memorial Airport,37.7873,-81.1242,2504,m
+KBLI,BLI,Bellingham International Airport,48.7928,-122.538,170,m
+KBLV,BLV,Scott AFB/Midamerica Airport,38.5452,-89.8352,459,m
+KBMI,BMI,Central Illinois Regional Airport at Bloomington-Normal,40.4771,-88.9159,871,m
+KBNA,BNA,Nashville International Airport,36.1245,-86.6782,599,l
+KBOI,BOI,Boise Air Terminal/Gowen Field,43.5644,-116.223,2871,l
+KBOS,BOS,Boston Logan International Airport,42.362,-71.0079,20,l
+KBPT,BPT,Jack Brooks Regional Airport,29.9508,-94.0207,15,m
+KBQK,BQK,Brunswick Golden Isles Airport,31.2588,-81.4665,26,m
+KBRD,BRD,Brainerd Lakes Regional Airport,46.4029,-94.1297,1232,m
+KBRL,BRL,Southeast Iowa Regional Airport,40.7832,-91.1255,698,m
+KBRO,BRO,Brownsville South Padre Island International Airport,25.9072,-97.4252,22,m
+KBTM,BTM,Bert Mooney Airport,45.9548,-112.497,5550,m
+KBTR,BTR,Baton Rouge Metropolitan Airport,30.5332,-91.1496,70,m
+KBTV,BTV,Patrick Leahy Burlington International Airport,44.4719,-73.1533,335,m
+KBUF,BUF,Buffalo Niagara International Airport,42.9405,-78.7322,728,l
+KBUR,BUR,Hollywood Burbank/Bob Hope Airport,34.2028,-118.3581,778,l
+KBVU,BLD,Boulder City Municipal Airport,35.9472,-114.8588,2201,m
+KBWI,BWI,Baltimore/Washington International Thurgood Marshall Airport,39.1754,-76.6683,146,l
+KBZN,BZN,Bozeman Yellowstone International Airport,45.7789,-111.1537,4473,m
+KCAE,CAE,Columbia Metropolitan Airport,33.9382,-81.123,236,m
+KCAK,CAK,Akron Canton Regional Airport,40.9161,-81.4422,1228,m
+KCCR,CCR,Buchanan Field,37.9897,-122.057,26,m
+KCDC,CDC,Cedar City Regional Airport,37.701,-113.099,5622,m
+KCDR,CDR,Chadron Municipal Airport,42.8376,-103.095,3297,m
+KCEC,CEC,Jack Mc Namara Field Airport,41.7789,-124.2364,61,m
+KCEZ,CEZ,Cortez Municipal Airport,37.303,-108.628,5918,m
+KCGI,CGI,Cape Girardeau Regional Airport,37.2253,-89.5708,342,m
+KCHA,CHA,Chattanooga Metropolitan Airport (Lovell Field),35.0353,-85.2038,683,m
+KCHO,CHO,Charlottesville Albemarle Airport,38.1386,-78.4529,639,m
+KCHS,CHS,Charleston International Airport,32.8962,-80.0382,46,l
+KCID,CID,The Eastern Iowa Airport,41.8847,-91.7108,869,m
+KCIU,CIU,Chippewa County International Airport,46.242,-84.4621,800,m
+KCKB,CKB,North Central West Virginia Airport,39.2966,-80.2281,1217,m
+KCLE,CLE,Cleveland Hopkins International Airport,41.4117,-81.8498,791,l
+KCLL,CLL,Easterwood Field,30.5886,-96.3638,320,m
+KCLT,CLT,Charlotte Douglas International Airport,35.214,-80.9431,748,l
+KCMH,CMH,John Glenn Columbus International Airport,39.998,-82.8919,815,l
+KCMI,CMI,University of Illinois Willard Airport,40.0398,-88.2762,755,m
+KCMX,CMX,Houghton County Memorial Airport,47.1684,-88.4891,1095,m
+KCNM,CNM,Cavern City Air Terminal,32.3375,-104.263,3295,m
+KCNY,CNY,Canyonlands Regional Airport,38.755,-109.755,4557,m
+KCOD,COD,Yellowstone Regional Airport,44.5202,-109.024,5102,m
+KCOS,COS,Colorado Springs Airport,38.8058,-104.701,6187,l
+KCOU,COU,Columbia Regional Airport,38.8181,-92.2196,889,m
+KCPR,CPR,Casper-Natrona County International Airport,42.9074,-106.4616,5350,m
+KCRP,CRP,Corpus Christi International Airport,27.7704,-97.5012,44,m
+KCRQ,CLD,McClellan-Palomar Airport,33.1283,-117.28,331,m
+KCRW,CRW,Yeager Airport,38.3731,-81.5932,981,m
+KCSG,CSG,Columbus Airport,32.5164,-84.9396,397,m
+KCVG,CVG,Cincinnati Northern Kentucky International Airport,39.0488,-84.6678,896,l
+KCVN,CVN,Clovis Municipal Airport,34.4266,-103.0788,4216,m
+KCWA,CWA,Central Wisconsin Airport,44.7774,-89.6702,1277,m
+KCYS,CYS,Cheyenne Regional Jerry Olson Field,41.1557,-104.812,6159,m
+KDAB,DAB,Daytona Beach International Airport,29.1825,-81.0595,34,m
+KDAL,DAL,Dallas Love Field,32.8448,-96.8477,487,l
+KDAY,DAY,James M. Cox Dayton International Airport,39.9024,-84.2194,1009,m
+KDBQ,DBQ,Dubuque Regional Airport,42.402,-90.7095,1077,m
+KDCA,DCA,Ronald Reagan Washington National Airport,38.8521,-77.0377,15,l
+KDDC,DDC,Dodge City Regional Airport,37.7634,-99.9656,2594,m
+KDEC,DEC,Decatur Airport,39.8346,-88.8657,682,m
+KDEN,DEN,Denver International Airport,39.86,-104.6738,5431,l
+KDFW,DFW,Dallas Fort Worth International Airport,32.8968,-97.038,607,l
+KDHN,DHN,Dothan Regional Airport,31.3213,-85.4496,401,m
+KDIK,DIK,Dickinson Theodore Roosevelt Regional Airport,46.7975,-102.8019,2592,m
+KDJT,DJT,President Donald J. Trump International Airport,26.6832,-80.0956,19,l
+KDLH,DLH,Duluth International Airport,46.8419,-92.1987,1428,m
+KDOV,DOV,Dover Civil Air Terminal/Dover Air Force Base,39.1295,-75.466,24,m
+KDRO,DRO,Durango La Plata County Airport,37.1515,-107.754,6685,m
+KDSM,DSM,Des Moines International Airport,41.534,-93.6567,958,l
+KDTS,DSI,Destin Executive Airport,30.4001,-86.4715,23,m
+KDTW,DTW,Detroit Metropolitan Wayne County Airport,42.2138,-83.3538,645,l
+KDUJ,DUJ,DuBois Regional Airport,41.1783,-78.8987,1817,m
+KDVL,DVL,Devils Lake Regional Airport,48.1155,-98.9088,1456,m
+KEAR,EAR,Kearney Regional Airport,40.727,-99.0068,2131,m
+KEAT,EAT,Pangborn Memorial Airport,47.3989,-120.207,1249,m
+KEAU,EAU,Chippewa Valley Regional Airport,44.8658,-91.4843,913,m
+KECP,ECP,Northwest Florida Beaches International Airport,30.3571,-85.7954,69,m
+KEDC,,Austin Executive Airport,30.398,-97.5669,620,m
+KEGE,EGE,Eagle County Regional Airport,39.6426,-106.918,6548,m
+KEKO,EKO,Elko Regional Airport,40.8249,-115.792,5140,m
+KELD,ELD,South Arkansas Regional Airport at Goodwin Field,33.221,-92.8133,277,m
+KELM,ELM,Elmira Corning Regional Airport,42.1599,-76.8916,954,m
+KELP,ELP,El Paso International Airport,31.8099,-106.3756,3959,l
+KERI,ERI,Erie International Tom Ridge Field,42.0831,-80.1739,732,m
+KESC,ESC,Delta County Airport,45.7232,-87.0886,609,m
+KEUG,EUG,Eugene Airport,44.1246,-123.212,374,m
+KEVV,EVV,Evansville Regional Airport,38.037,-87.5324,418,m
+KEWB,EWB,New Bedford Regional Airport,41.6761,-70.9569,80,m
+KEWN,EWN,Coastal Carolina Regional Airport,35.073,-77.0429,18,m
+KEWR,EWR,Newark Liberty International Airport,40.6894,-74.1705,18,l
+KEYW,EYW,Key West International Airport,24.5561,-81.7596,3,m
+KFAR,FAR,Hector International Airport,46.9207,-96.8158,902,m
+KFAT,FAT,Fresno Yosemite International Airport,36.7758,-119.718,336,l
+KFAY,FAY,Fayetteville Regional Airport - Grannis Field,34.9912,-78.8803,189,m
+KFHR,FRD,Friday Harbor Airport,48.5237,-123.0246,113,m
+KFLG,FLG,Flagstaff Pulliam Airport,35.1398,-111.6698,7014,m
+KFLL,FLL,Fort Lauderdale Hollywood International Airport,26.0726,-80.1527,9,l
+KFLO,FLO,Florence Regional Airport,34.1854,-79.7239,146,m
+KFNT,FNT,Bishop International Airport,42.9693,-83.7434,782,m
+KFOD,FOD,Fort Dodge Regional Airport,42.5526,-94.1912,1156,m
+KFSD,FSD,Sioux Falls Regional Airport,43.5855,-96.7412,1429,m
+KFSM,FSM,Fort Smith Regional Airport,35.3366,-94.3674,469,m
+KFTW,FTW,Fort Worth Meacham International Airport,32.8199,-97.3608,710,m
+KFWA,FWA,Fort Wayne International Airport,40.9789,-85.1945,814,m
+KGCC,GCC,Northeast Wyoming Regional Airport,44.3489,-105.539,4365,m
+KGCK,GCK,Garden City Regional Airport,37.9275,-100.724,2891,m
+KGCN,GCN,Grand Canyon National Park Airport,35.9524,-112.147,6609,m
+KGDV,GDV,Dawson Community Airport,47.1377,-104.8069,2458,m
+KGEG,GEG,Spokane International Airport,47.6199,-117.534,2376,l
+KGFK,GFK,Grand Forks International Airport,47.9493,-97.1761,845,m
+KGGG,GGG,East Texas Regional Airport,32.384,-94.7115,365,m
+KGGW,GGW,Glasgow Valley County Airport Wokal Field,48.2125,-106.615,2296,m
+KGJT,GJT,Grand Junction Regional Airport,39.1267,-108.5294,4858,m
+KGLH,GLH,Mid Delta Regional Airport,33.4829,-90.9856,131,m
+KGNV,GNV,Gainesville Regional Airport,29.6901,-82.2718,152,m
+KGPI,FCA,Glacier Park International Airport,48.3105,-114.256,2977,m
+KGPT,GPT,Gulfport Biloxi International Airport,30.4056,-89.0698,28,m
+KGRB,GRB,Austin Straubel International Airport,44.4835,-88.1308,695,m
+KGRI,GRI,Central Nebraska Regional Airport,40.9675,-98.3096,1847,m
+KGRK,GRK,Killeen Regional Airport / Robert Gray Army Airfield,31.0672,-97.8289,1015,m
+KGRR,GRR,Gerald R. Ford International Airport,42.8808,-85.5228,794,l
+KGSO,GSO,Piedmont Triad International Airport,36.0994,-79.9373,925,l
+KGSP,GSP,Greenville-Spartanburg International Airport,34.8957,-82.2189,964,m
+KGTF,GTF,Great Falls International Airport,47.482,-111.371,3680,m
+KGTR,GTR,Golden Triangle Regional Airport,33.4503,-88.5914,264,m
+KGUC,GUC,Gunnison Crested Butte Regional Airport,38.5347,-106.9346,7680,m
+KGUP,GUP,Gallup Municipal Airport,35.5117,-108.7882,6472,m
+KGYY,GYY,Gary/Chicago International Airport,41.6171,-87.4132,591,m
+KHDN,HDN,Yampa Valley Airport,40.4812,-107.218,6606,m
+KHGR,HGR,Hagerstown Regional Richard A Henson Field,39.7088,-77.728,703,m
+KHHR,HHR,Jack Northrop Field Hawthorne Municipal Airport,33.9228,-118.335,66,m
+KHIB,HIB,Range Regional Airport,47.3848,-92.8369,1354,m
+KHII,HII,Lake Havasu City Airport,34.5705,-114.3577,783,m
+KHLN,HLN,Helena Regional Airport,46.6068,-111.983,3877,m
+KHOB,HOB,Lea County Regional Airport,32.6875,-103.217,3661,m
+KHOT,HOT,Memorial Field Airport,34.4788,-93.0963,540,m
+KHOU,HOU,William P. Hobby Airport,29.6453,-95.2768,46,l
+KHPN,HPN,Westchester County Airport,41.067,-73.7076,439,m
+KHRL,HRL,Valley International Airport,26.2285,-97.6544,36,m
+KHRO,HRO,Boone County Airport,36.2615,-93.1547,1365,m
+KHSV,HSV,Huntsville International Airport,34.6362,-86.7744,629,m
+KHTS,HTS,Tri-State Airport / Milton J. Ferguson Field,38.3667,-82.558,828,m
+KHVN,HVN,Tweed New Haven Airport,41.2629,-72.8877,12,m
+KHVR,HVR,Havre City County Airport,48.5414,-109.7629,2591,m
+KHXD,HHH,Hilton Head Airport,32.2244,-80.6975,19,m
+KHYA,HYA,Cape Cod Gateway Airport,41.6693,-70.2804,54,m
+KHYS,HYS,Hays Regional Airport,38.8445,-99.2731,1999,m
+KIAD,IAD,Washington Dulles International Airport,38.9445,-77.4558,312,l
+KIAG,IAG,Niagara Falls International Airport,43.1073,-78.9462,589,m
+KIAH,IAH,George Bush Intercontinental Airport,29.9844,-95.3414,97,l
+KICT,ICT,Wichita Dwight D. Eisenhower National Airport,37.6503,-97.4286,1333,m
+KIDA,IDA,Idaho Falls Regional Airport,43.5146,-112.071,4744,m
+KILG,ILG,Wilmington Airport,39.6787,-75.6065,80,m
+KILM,ILM,Wilmington International Airport,34.2723,-77.9051,32,m
+KIMT,IMT,Ford Airport,45.8191,-88.1146,1182,m
+KIND,IND,Indianapolis International Airport,39.7173,-86.2944,797,l
+KINL,INL,Falls International Airport,48.5662,-93.4031,1185,m
+KIPL,IPL,Imperial County Airport,32.8354,-115.574,-54,m
+KIPT,IPT,Williamsport Regional Airport,41.2421,-76.9224,529,m
+KIRK,IRK,Kirksville Regional Airport,40.0935,-92.5449,966,m
+KISP,ISP,Long Island MacArthur Airport,40.7963,-73.1017,99,m
+KITH,ITH,Ithaca Tompkins Regional Airport,42.491,-76.4584,1099,m
+KIWA,AZA,Mesa Gateway Airport,33.3078,-111.655,1382,m
+KJAC,JAC,Jackson Hole Airport,43.6073,-110.738,6451,m
+KJAN,JAN,Jackson-Medgar Wiley Evers International Airport,32.3112,-90.0759,346,m
+KJAX,JAX,Jacksonville International Airport,30.4925,-81.6878,30,l
+KJBR,JBR,Jonesboro Municipal Airport,35.8317,-90.6464,262,m
+KJFK,JFK,John F. Kennedy International Airport,40.6394,-73.7793,13,l
+KJLN,JLN,Joplin Regional Airport,37.1518,-94.4983,981,m
+KJMS,JMS,Jamestown Regional Airport,46.9297,-98.6782,1500,m
+KJQF,USA,Concord-Padgett Regional Airport,35.3878,-80.7091,705,m
+KJST,JST,John Murtha Johnstown Cambria County Airport,40.3161,-78.8339,2284,m
+KLAF,LAF,Purdue University Airport,40.4129,-86.9394,606,m
+KLAL,LAL,Lakeland Linder International Airport,27.9893,-82.0207,142,m
+KLAN,LAN,Capital Region International Airport,42.7776,-84.5857,861,m
+KLAR,LAR,Laramie Regional Airport,41.3121,-105.675,7284,m
+KLAS,LAS,Harry Reid International Airport,36.0834,-115.1518,2181,l
+KLAW,LAW,Lawton Fort Sill Regional Airport,34.5677,-98.4166,1110,m
+KLAX,LAX,Los Angeles International Airport,33.9425,-118.408,125,l
+KLBB,LBB,Lubbock Preston Smith International Airport,33.6636,-101.823,3282,m
+KLBE,LBE,Arnold Palmer Regional Airport,40.2759,-79.4048,1199,m
+KLBF,LBF,North Platte Regional Airport Lee Bird Field,41.1262,-100.684,2777,m
+KLBL,LBL,Liberal Mid-America Regional Airport,37.0442,-100.96,2885,m
+KLCH,LCH,Lake Charles Regional Airport,30.1261,-93.2233,15,m
+KLCK,LCK,Rickenbacker International Airport,39.8138,-82.9278,744,m
+KLEB,LEB,Lebanon Municipal Airport,43.6261,-72.3042,603,m
+KLEX,LEX,Blue Grass Airport,38.0351,-84.6067,979,m
+KLFT,LFT,Lafayette Regional Airport,30.2053,-91.9876,42,m
+KLGA,LGA,LaGuardia Airport,40.7772,-73.8726,21,l
+KLGB,LGB,Long Beach International Airport,33.8165,-118.1499,60,l
+KLIT,LIT,Bill & Hillary Clinton National Airport/Adams Field,34.7292,-92.2236,262,m
+KLNK,LNK,Lincoln Airport,40.8449,-96.7618,1219,m
+KLNS,LNS,Lancaster Airport,40.1217,-76.2961,403,m
+KLRD,LRD,Laredo International Airport,27.5438,-99.4616,508,m
+KLRU,LRU,Las Cruces International Airport,32.2894,-106.922,4456,m
+KLSE,LSE,La Crosse Regional Airport,43.879,-91.2567,655,m
+KLUK,LUK,Cincinnati Municipal Airport Lunken Field,39.1024,-84.4189,483,m
+KLWB,LWB,Greenbrier Valley Airport,37.8579,-80.4004,2302,m
+KLWS,LWS,Lewiston Nez Perce County Airport,46.3745,-117.015,1442,m
+KLYH,LYH,Lynchburg Regional Airport - Preston Glenn Field,37.3267,-79.2004,938,m
+KMAF,MAF,Midland International Air and Space Port,31.9425,-102.202,2871,m
+KMBS,MBS,MBS International Airport,43.5332,-84.0831,668,m
+KMCE,MCE,Merced Regional Macready Field,37.2847,-120.514,155,m
+KMCI,MCI,Kansas City International Airport,39.3017,-94.7139,1026,l
+KMCK,MCK,McCook Ben Nelson Regional Airport,40.2078,-100.5928,2583,m
+KMCN,MCN,Middle Georgia Regional Airport,32.6928,-83.6492,354,m
+KMCO,MCO,Orlando International Airport,28.4294,-81.309,96,l
+KMCW,MCW,Mason City Municipal Airport,43.1598,-93.3297,1213,m
+KMDT,MDT,Harrisburg International Airport,40.1928,-76.7623,310,m
+KMDW,MDW,Chicago Midway International Airport,41.786,-87.7524,620,l
+KMEI,MEI,Key Field / Meridian Regional Airport,32.3326,-88.7519,297,m
+KMEM,MEM,Frederick W. Smith International Airport,35.0438,-89.9763,341,l
+KMFE,MFE,McAllen Miller International Airport,26.1761,-98.238,107,m
+KMFR,MFR,Rogue Valley International-Medford Airport,42.3742,-122.873,1335,m
+KMGC,MGC,Michigan City Municipal Airport,41.7033,-86.8212,655,m
+KMGM,MGM,Montgomery Regional (Dannelly Field) Airport,32.3006,-86.394,221,m
+KMGW,MGW,Morgantown Municipal Airport Walter L. (Bill) Hart Field,39.6433,-79.9176,1248,m
+KMHK,MHK,Manhattan Regional Airport,39.141,-96.6708,1057,m
+KMHT,MHT,Manchester-Boston Regional Airport,42.9326,-71.4357,266,m
+KMIA,MIA,Miami International Airport,25.796,-80.2898,8,l
+KMKE,MKE,General Mitchell International Airport,42.9472,-87.8966,723,l
+KMKG,MKG,Muskegon County Airport,43.1695,-86.2382,629,m
+KMKL,MKL,McKellar-Sipes Regional Airport,35.5999,-88.9156,434,m
+KMLB,MLB,Melbourne Orlando International Airport,28.102,-80.6411,33,m
+KMLI,MLI,Quad City International Airport,41.4485,-90.5075,590,m
+KMLU,MLU,Monroe Regional Airport,32.5109,-92.0377,79,m
+KMMH,MMH,Mammoth Yosemite Airport,37.6254,-118.8431,7135,m
+KMOB,MOB,Mobile Regional Airport,30.6912,-88.2428,219,m
+KMOT,MOT,Minot International Airport,48.258,-101.2791,1716,m
+KMRY,MRY,Monterey Regional Airport,36.5868,-121.8442,257,m
+KMSL,MSL,Northwest Alabama Regional Airport,34.7451,-87.613,551,m
+KMSN,MSN,Dane County Regional Truax Field,43.1399,-89.3375,887,m
+KMSO,MSO,Missoula Montana Airport,46.9158,-114.0911,3206,m
+KMSP,MSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,44.8801,-93.2217,841,l
+KMSS,MSS,Massena International Airport Richards Field,44.9362,-74.8443,215,m
+KMSY,MSY,Louis Armstrong New Orleans International Airport,29.9934,-90.2647,4,l
+KMTJ,MTJ,Montrose Regional Airport,38.5098,-107.894,5759,m
+KMWA,MWA,Veterans Airport of Southern Illinois,37.7512,-89.0166,472,m
+KMWL,MWL,Mineral Wells Regional Airport,32.7816,-98.0602,974,m
+KMYL,MYL,McCall Municipal Airport,44.8888,-116.1011,5024,m
+KMYR,MYR,Myrtle Beach International Airport,33.6797,-78.9283,25,l
+KNYL,YUM,Yuma International Airport / Marine Corps Air Station Yuma,32.6509,-114.6094,213,m
+KOAJ,OAJ,Albert J Ellis Airport,34.8292,-77.6121,94,m
+KOAK,OAK,Oakland San Francisco Bay Airport,37.7201,-122.2212,9,l
+KOGD,OGD,Ogden Hinckley Airport,41.1959,-112.012,4473,m
+KOGS,OGS,Ogdensburg International Airport,44.6819,-75.4655,297,m
+KOKC,OKC,OKC Will Rogers World Airport,35.3934,-97.5982,1295,l
+KOLF,OLF,L M Clayton Airport,48.0945,-105.575,1986,m
+KOLM,OLM,Olympia Regional Airport,46.9694,-122.903,209,m
+KOMA,OMA,Eppley Airfield,41.3032,-95.8941,984,l
+KONT,ONT,Ontario International Airport,34.056,-117.601,944,l
+KOPF,OPF,Miami-Opa Locka Executive Airport,25.907,-80.2784,8,m
+KORD,ORD,Chicago O'Hare International Airport,41.9786,-87.9048,680,l
+KORF,ORF,Norfolk International Airport,36.8953,-76.201,26,l
+KORH,ORH,Worcester Regional Airport,42.2673,-71.8757,1009,m
+KORS,ESD,Orcas Island Airport,48.7082,-122.91,31,m
+KOTH,OTH,Southwest Oregon Regional Airport,43.4171,-124.246,17,m
+KOWB,OWB,Owensboro Daviess County Airport,37.7401,-87.1668,407,m
+KOXB,OCE,Ocean City Municipal Airport,38.3104,-75.124,11,m
+KPAE,PAE,Seattle Paine Field International Airport,47.9063,-122.282,606,m
+KPAH,PAH,Barkley Regional Airport,37.0608,-88.7738,410,m
+KPBG,PBG,Plattsburgh International Airport,44.6509,-73.4681,234,m
+KPCW,,Erie-Ottawa International Airport,41.5156,-82.8683,590,m
+KPDK,PDK,DeKalb Peachtree Airport,33.8763,-84.3021,1003,m
+KPDT,PDT,Eastern Oregon Regional Airport at Pendleton,45.6951,-118.841,1497,m
+KPDX,PDX,Portland International Airport,45.5887,-122.598,31,l
+KPGA,PGA,Page Municipal Airport,36.9242,-111.4477,4316,m
+KPGD,PGD,Punta Gorda Airport,26.9202,-81.9905,26,m
+KPGV,PGV,Pitt-Greenville Airport,35.6355,-77.3843,26,m
+KPHF,PHF,Newport News Williamsburg International Airport,37.1319,-76.493,42,m
+KPHL,PHL,Philadelphia International Airport,39.8719,-75.2411,36,l
+KPHX,PHX,Phoenix Sky Harbor International Airport,33.4353,-112.0059,1135,l
+KPIA,PIA,General Wayne A. Downing Peoria International Airport,40.6638,-89.6926,660,m
+KPIB,PIB,Hattiesburg Laurel Regional Airport,31.4671,-89.3371,298,m
+KPIE,PIE,St. Petersburg Clearwater International Airport,27.9102,-82.6874,11,l
+KPIH,PIH,Pocatello Regional Airport,42.9098,-112.596,4452,m
+KPIR,PIR,Pierre Regional Airport,44.3827,-100.286,1744,m
+KPIT,PIT,Pittsburgh International Airport,40.4915,-80.2329,1203,l
+KPKB,PKB,Mid Ohio Valley Regional Airport,39.3451,-81.4392,858,m
+KPLN,PLN,Pellston Regional Airport of Emmet County Airport,45.5709,-84.7967,721,m
+KPNS,PNS,Pensacola International Airport,30.4727,-87.1866,121,l
+KPQI,PQI,Presque Isle International Airport,46.689,-68.0448,534,m
+KPRC,PRC,Prescott Regional Airport - Ernest A. Love Field,34.6535,-112.4199,5045,m
+KPSC,PSC,Tri Cities Airport,46.2647,-119.119,410,m
+KPSM,PSM,Portsmouth International Airport at Pease,43.0779,-70.8233,100,m
+KPSP,PSP,Palm Springs International Airport,33.8297,-116.507,477,l
+KPUB,PUB,Pueblo Memorial Airport,38.2891,-104.497,4726,m
+KPUW,PUW,Pullman-Moscow Regional Airport,46.7416,-117.1116,2556,m
+KPVD,PVD,Rhode Island T. F. Green International Airport,41.725,-71.4257,55,l
+KPVU,PVU,Provo Municipal Airport,40.2189,-111.7224,4497,m
+KPWM,PWM,Portland International Jetport,43.6462,-70.3093,76,l
+KRAP,RAP,Rapid City Regional Airport,44.0453,-103.057,3204,m
+KRDD,RDD,Redding Municipal Airport,40.509,-122.293,505,m
+KRDM,RDM,Roberts Field,44.2541,-121.15,3080,m
+KRDU,RDU,Raleigh-Durham International Airport,35.8787,-78.7873,435,l
+KRFD,RFD,Chicago Rockford International Airport,42.1954,-89.0972,742,m
+KRHI,RHI,Rhinelander Oneida County Airport,45.6312,-89.4675,1624,m
+KRIC,RIC,Richmond International Airport,37.5052,-77.3197,167,l
+KRIW,RIW,Central Wyoming Regional Airport,43.0642,-108.46,5525,m
+KRKD,RKD,Knox County Regional Airport,44.0601,-69.0992,56,m
+KRKS,RKS,Southwest Wyoming Regional Airport,41.5942,-109.065,6764,m
+KRNO,RNO,Reno Tahoe International Airport,39.4991,-119.768,4415,l
+KROA,ROA,Roanoke–Blacksburg Regional Airport,37.3255,-79.9754,1175,m
+KROC,ROC,Frederick Douglass Greater Rochester International Airport,43.1189,-77.6724,559,l
+KROW,ROW,Roswell Air Center Airport,33.3016,-104.531,3671,m
+KRST,RST,Rochester International Airport,43.9083,-92.5,1317,m
+KRSW,RSW,Southwest Florida International Airport,26.5347,-81.7528,30,l
+KRUT,RUT,Rutland - Southern Vermont Regional Airport,43.5294,-72.9496,787,m
+KSAF,SAF,Santa Fe Municipal Airport,35.6171,-106.089,6348,m
+KSAN,SAN,San Diego International Airport,32.7336,-117.19,17,l
+KSAT,SAT,San Antonio International Airport,29.5337,-98.4698,809,l
+KSAV,SAV,Savannah Hilton Head International Airport,32.1266,-81.2,50,l
+KSAW,MQT,Marquette Sawyer Regional Airport,46.3515,-87.3959,1221,m
+KSBA,SBA,Santa Barbara Municipal Airport,34.4262,-119.84,13,m
+KSBD,SBD,San Bernardino International Airport,34.0967,-117.2366,1159,l
+KSBN,SBN,South Bend International Airport,41.7083,-86.3169,799,m
+KSBP,SBP,San Luis County Regional Airport,35.2368,-120.642,212,m
+KSBY,SBY,Salisbury Ocean City Wicomico Regional Airport,38.3405,-75.5103,52,m
+KSCK,SCK,Stockton Metropolitan Airport,37.8933,-121.2381,33,m
+KSDF,SDF,Louisville Muhammad Ali International Airport,38.1706,-85.7351,501,l
+KSDY,SDY,Sidney - Richland Regional Airport,47.7051,-104.1944,1985,m
+KSEA,SEA,Seattle–Tacoma International Airport,47.4479,-122.3103,433,l
+KSFB,SFB,Orlando Sanford International Airport,28.7743,-81.2346,55,l
+KSFO,SFO,San Francisco International Airport,37.6198,-122.3748,13,l
+KSGF,SGF,Springfield Branson National Airport,37.245,-93.3886,1268,m
+KSGJ,UST,Northeast Florida Regional Airport,29.9592,-81.3398,10,m
+KSGU,SGU,St George Regional Airport,37.0364,-113.5103,2941,m
+KSHD,SHD,Shenandoah Valley Regional Airport,38.2638,-78.8964,1201,m
+KSHR,SHR,Sheridan County Airport,44.7692,-106.98,4021,m
+KSHV,SHV,Shreveport Regional Airport,32.4447,-93.8267,258,m
+KSJC,SJC,Mineta San Jose International Airport,37.3625,-121.9292,62,l
+KSJT,SJT,San Angelo Regional Mathis Field,31.3577,-100.496,1919,m
+KSKX,TSM,Taos Regional Airport,36.4525,-105.6775,7095,m
+KSLC,SLC,Salt Lake City International Airport,40.7889,-111.9799,4227,l
+KSLE,SLE,Salem-Willamette Valley Airport/McNary Field,44.9095,-123.003,214,m
+KSLK,SLK,Adirondack Regional Airport,44.3869,-74.2046,1663,m
+KSLN,SLN,Salina Municipal Airport,38.791,-97.6522,1288,m
+KSMF,SMF,Sacramento International Airport,38.6954,-121.591,27,l
+KSMN,SMN,Lemhi County Airport,45.1222,-113.882,4043,m
+KSMX,SMX,Santa Maria Public Airport Captain G Allan Hancock Field,34.8989,-120.457,261,m
+KSNA,SNA,John Wayne Orange County International Airport,33.6751,-117.8693,56,l
+KSOW,SOW,Show Low Regional Airport,34.2641,-110.0071,6415,m
+KSPI,SPI,Abraham Lincoln Capital Airport,39.8441,-89.6779,598,m
+KSPS,SPS,Wichita Falls Municipal Airport / Sheppard Air Force Base,33.9888,-98.4919,1019,m
+KSQL,SQL,San Carlos Airport,37.5131,-122.2508,5,m
+KSRQ,SRQ,Sarasota Bradenton International Airport,27.3946,-82.5544,30,l
+KSTC,STC,Saint Cloud Regional Airport,45.5466,-94.0599,1031,m
+KSTL,STL,St. Louis Lambert International Airport,38.7487,-90.37,618,l
+KSTS,STS,Charles M. Schulz Sonoma County Airport,38.509,-122.813,128,m
+KSUN,SUN,Friedman Memorial Airport,43.5044,-114.296,5318,m
+KSUX,SUX,Sioux Gateway Airport / Brigadier General Bud Day Field,42.3976,-96.3822,1098,m
+KSVC,SVC,Grant County Airport,32.6367,-108.1547,5446,m
+KSWF,SWF,New York Stewart International Airport,41.5042,-74.1089,491,m
+KSWO,SWO,Stillwater Regional Airport,36.1621,-97.0856,1000,m
+KSYR,SYR,Syracuse Hancock International Airport,43.1112,-76.1063,421,l
+KTBN,TBN,Waynesville-St. Robert Regional Airport-Forney Field,37.7416,-92.1407,1159,m
+KTEB,TEB,Teterboro Airport,40.8501,-74.0608,9,m
+KTEX,TEX,Telluride Regional Airport,37.9538,-107.908,9070,m
+KTIW,TIW,Tacoma Narrows Airport,47.2674,-122.5773,294,m
+KTLH,TLH,Tallahassee International Airport,30.4012,-84.3543,81,m
+KTOL,TOL,Eugene F. Kranz Toledo Express Airport,41.5868,-83.8078,683,m
+KTPA,TPA,Tampa International Airport,27.9755,-82.5332,26,l
+KTRI,TRI,Tri-Cities Regional TN/VA Airport,36.4752,-82.4074,1519,m
+KTRK,TKF,Truckee Tahoe Airport,39.3186,-120.1406,5900,m
+KTTN,TTN,Trenton Mercer Airport,40.2767,-74.8135,213,m
+KTUL,TUL,Tulsa International Airport,36.1971,-95.8862,677,l
+KTUP,TUP,Tupelo Regional Airport,34.2681,-88.7699,346,m
+KTUS,TUS,Tucson International Airport,32.115,-110.9381,2643,l
+KTVC,TVC,Cherry Capital Airport,44.7414,-85.5822,624,m
+KTVF,TVF,Thief River Falls Regional Airport,48.0657,-96.185,1119,m
+KTWF,TWF,Joslin Field Magic Valley Regional Airport,42.4818,-114.488,4154,m
+KTXK,TXK,Texarkana Regional Airport (Webb Field),33.4537,-93.991,390,m
+KTYR,TYR,Tyler Pounds Regional Airport,32.3541,-95.4024,544,m
+KTYS,TYS,McGhee Tyson Airport,35.811,-83.994,981,l
+KUIN,UIN,Quincy Regional Airport Baldwin Field,39.9427,-91.1946,768,m
+KUNV,SCE,State College Regional Airport,40.8494,-77.8485,1239,m
+KUUU,NPT,Newport State Airport,41.5322,-71.281,172,m
+KVCT,VCT,Victoria Regional Airport,28.8526,-96.9185,115,m
+KVEL,VEL,Vernal Regional Airport,40.4362,-109.5117,5278,m
+KVLD,VLD,Valdosta Regional Airport,30.7825,-83.2767,203,m
+KVPS,VPS,Destin-Fort Walton Beach Airport,30.4813,-86.5158,87,m
+KVRB,VRB,Vero Beach Regional Airport,27.6556,-80.4179,24,m
+KWST,WST,Westerly State Airport,41.3496,-71.8034,81,m
+KWYS,WYS,Yellowstone Airport,44.6884,-111.118,6649,m
+KXNA,XNA,Northwest Arkansas National Airport,36.2819,-94.3068,1287,m
+KXWA,XWA,Williston Basin International Airport,48.2609,-103.7512,2344,m
+KYKM,YKM,Yakima Air Terminal McAllister Field,46.5682,-120.544,1099,m
+MMAA,ACA,General Juan N. Álvarez International Airport,16.7571,-99.7531,16,l
+MMAS,AGU,Aguascalientes International Airport,21.6996,-102.3184,6112,l
+MMBT,HUX,Bahías de Huatulco International Airport,15.7754,-96.2605,464,l
+MMCE,CME,Ciudad del Carmen International Airport,18.6515,-91.7994,10,m
+MMCL,CUL,Bachigualato Federal International Airport,24.765,-107.4752,108,l
+MMCM,CTM,Chetumal International Airport,18.505,-88.328,39,m
+MMCN,CEN,Ciudad Obregón International Airport,27.3926,-109.833,243,m
+MMCP,CPE,Ingeniero Alberto Acuña Ongay International Airport,19.816,-90.5001,34,m
+MMCS,CJS,Abraham González International Airport,31.6367,-106.4285,3904,l
+MMCU,CUU,General Roberto Fierro Villalobos International Airport,28.7026,-105.9638,4462,l
+MMCV,CVM,General Pedro Jose Mendez International Airport,23.7033,-98.9565,761,m
+MMCZ,CZM,Cozumel International Airport,20.5149,-86.9285,15,l
+MMDO,DGO,General Guadalupe Victoria International Airport,24.1255,-104.5279,6104,m
+MMEP,TPQ,Amado Nervo National Airport,21.4198,-104.8425,3020,m
+MMGL,GDL,Guadalajara International Airport,20.5233,-103.3101,5016,l
+MMGM,GYM,General José María Yáñez International Airport,27.969,-110.925,59,m
+MMHO,HMO,General Ignacio L. Pesqueira International Airport,29.0928,-111.053,627,l
+MMIA,CLQ,Licenciado Miguel de la Madrid International Airport,19.277,-103.577,2467,m
+MMIO,SLW,Plan de Guadalupe International Airport,25.5379,-100.9283,4778,m
+MMIT,IZT,General Antonio Cárdenas Rodríguez National Airport / Ixtepec Air Base,16.446,-95.0937,164,m
+MMLM,LMM,Valle del Fuerte International Airport,25.6855,-109.0812,16,m
+MMLO,BJX,Guanajuato International Airport,20.9927,-101.4803,5956,l
+MMLP,LAP,Manuel Márquez de León International Airport,24.0723,-110.3627,69,m
+MMLT,LTO,Loreto International Airport,25.9895,-111.3484,34,l
+MMMA,MAM,General Servando Canales International Airport,25.7699,-97.5253,25,m
+MMMD,MID,Manuel Crescencio Rejón International Airport,20.9305,-89.6455,38,l
+MMML,MXL,General Rodolfo Sánchez Taboada International Airport,32.6306,-115.2428,74,m
+MMMM,MLM,General Francisco J. Mujica International Airport,19.8499,-101.025,6033,l
+MMMT,MTT,Minatitlán/Coatzacoalcos International Airport,18.1034,-94.5807,36,m
+MMMX,MEX,Mexico City Benito Juárez International Airport,19.4358,-99.0703,7316,l
+MMMY,MTY,Monterrey International Airport,25.7785,-100.107,1278,l
+MMMZ,MZT,General Rafael Buelna International Airport,23.1628,-106.2645,38,l
+MMNL,NLD,Quetzalcóatl International Airport,27.4439,-99.5705,484,m
+MMOX,OAX,Xoxocotlán International Airport,16.9988,-96.7261,4989,l
+MMPA,PAZ,El Tajín National Airport,20.6027,-97.4608,497,m
+MMPB,PBC,Hermanos Serdán International Airport,19.1585,-98.3716,7361,l
+MMPG,PDS,Piedras Negras International Airport,28.6279,-100.5352,901,m
+MMPN,UPN,Uruapan - Licenciado y General Ignacio Lopez Rayon International Airport,19.3967,-102.039,5258,m
+MMPR,PVR,Puerto Vallarta International Airport,20.6799,-105.2544,23,l
+MMPS,PXM,Puerto Escondido International Airport,15.8768,-97.0891,294,m
+MMQT,QRO,Querétaro Intercontinental Airport,20.6188,-100.1864,6296,l
+MMRX,REX,General Lucio Blanco International Airport,26.0089,-98.2285,139,m
+MMSD,SJD,Los Cabos International Airport,23.1519,-109.7207,374,l
+MMSL,CSW,Cabo San Lucas International Airport,22.9491,-109.9395,459,m
+MMSM,NLU,Felipe Ángeles International Airport,19.7438,-99.0151,7369,l
+MMSP,SLP,Ponciano Arriaga International Airport,22.262,-100.9357,6035,m
+MMTC,TRC,Francisco Sarabia Tinoco International Airport,25.5623,-103.4046,3688,m
+MMTG,TGZ,Angel Albino Corzo International Airport,16.5616,-93.0257,1499,m
+MMTJ,TIJ,General Abelardo L. Rodriguez International Airport,32.541,-116.97,489,l
+MMTL,TQO,Felipe Carrillo Puerto International Airport Tulum,20.1721,-87.6603,66,l
+MMTM,TAM,General Francisco Javier Mina International Airport,22.2926,-97.8671,80,m
+MMTO,TLC,Adolfo López Mateos International Airport,19.3369,-99.5658,8466,l
+MMTP,TAP,Tapachula International Airport,14.7945,-92.3699,97,m
+MMUN,CUN,Cancún International Airport,21.0408,-86.8735,22,l
+MMVA,VSA,Carlos Rovirosa Pérez International Airport,17.9943,-92.8182,46,l
+MMVR,VER,General Heriberto Jara International Airport,19.1396,-96.1886,90,l
+MMZC,ZCL,General Leobardo C. Ruiz International Airport,22.8949,-102.6872,7141,m
+MMZH,ZIH,Ixtapa-Zihuatanejo International Airport,17.6018,-101.4606,26,l
+MMZO,ZLO,Playa de Oro International Airport,19.1448,-104.559,30,m
+PABA,BTI,Barter Island Long Range Radar Station Airport,70.134,-143.582,2,m
+PABE,BET,Bethel Airport,60.7798,-161.838,126,m
+PABR,BRW,Wiley Post Will Rogers Memorial Airport,71.2854,-156.766,44,m
+PACD,CDB,Cold Bay Airport,55.2079,-162.725,96,m
+PACV,CDV,Merle K (Mudhole) Smith Airport,60.4918,-145.478,54,m
+PADE,DRG,Deering Airport,66.0689,-162.7669,21,m
+PADK,ADK,Adak Airport,51.8836,-176.6428,18,m
+PADL,DLG,Dillingham Airport,59.0447,-158.505,81,m
+PADQ,ADQ,Kodiak Airport,57.75,-152.494,78,m
+PADU,DUT,Tom Madsen (Dutch Harbor) Airport,53.8988,-166.545,22,m
+PAEM,EMK,Emmonak Airport,62.7861,-164.491,13,m
+PAEN,ENA,Kenai Municipal Airport,60.5709,-151.2452,99,m
+PAFA,FAI,Fairbanks International Airport,64.8151,-147.856,439,m
+PAFM,ABL,Ambler Airport,67.1055,-157.8553,334,m
+PAGA,GAL,Edward G. Pitka Sr Airport,64.7362,-156.937,153,m
+PAGK,GKN,Gulkana Airport,62.1559,-145.4547,1586,m
+PAGM,GAM,Gambell Airport,63.7677,-171.7333,27,m
+PAGS,GST,Gustavus Airport,58.4253,-135.707,35,m
+PAHC,HCR,Holy Cross Airport,62.1883,-159.775,70,m
+PAHL,HSL,Huslia Airport,65.6979,-156.351,220,m
+PAHN,HNS,Haines Airport,59.2439,-135.5239,15,m
+PAHO,HOM,Homer Airport,59.6445,-151.4792,84,m
+PAII,EGX,Egegik Airport,58.1844,-157.3749,92,m
+PAIK,IAN,Bob Baker Memorial Airport,66.9761,-160.439,166,m
+PAIL,ILI,Iliamna Airport,59.7544,-154.911,192,m
+PAIM,UTO,Indian Mountain LRRS Airport,65.9928,-153.704,1273,m
+PAJN,JNU,Juneau International Airport,58.3549,-134.5744,21,m
+PAKN,AKN,King Salmon Airport,58.6778,-156.652,73,m
+PAKP,AKP,Anaktuvuk Pass Airport,68.1336,-151.743,2102,m
+PAKT,KTN,Ketchikan International Airport,55.3556,-131.714,89,m
+PAKW,KLW,Klawock Airport,55.5792,-133.076,80,m
+PALU,LUR,Cape Lisburne LRRS Airport,68.8751,-166.11,16,m
+PAMC,MCG,McGrath Airport,62.9529,-155.606,341,m
+PAMR,MRI,Merrill Field,61.2128,-149.844,137,m
+PAMY,MYU,Mekoryuk Airport,60.3723,-166.2698,48,m
+PANC,ANC,Ted Stevens Anchorage International Airport,61.179,-149.9926,152,l
+PANI,ANI,Aniak Airport,61.5816,-159.543,88,m
+PANV,ANV,Anvik Airport,62.6467,-160.191,291,m
+PAOM,OME,Nome Airport,64.5122,-165.445,37,m
+PAOR,ORT,Northway Airport,62.9613,-141.929,1715,m
+PAOT,OTZ,Ralph Wien Memorial Airport,66.8847,-162.599,14,m
+PAPB,STG,St George Airport,56.5773,-169.6638,125,m
+PAPG,PSG,Petersburg James A Johnson Airport,56.8017,-132.945,111,m
+PAPH,PTH,Port Heiden Airport,56.9579,-158.6302,95,m
+PAPM,PTU,Platinum Airport,59.0177,-161.8279,15,m
+PAQT,NUI,Nuiqsut Airport,70.21,-151.006,38,m
+PARC,ARC,Arctic Village Airport,68.1147,-145.579,2092,m
+PARY,RBY,Ruby Airport,64.7272,-155.47,658,m
+PASA,SVA,Savoonga Airport,63.6864,-170.493,53,m
+PASC,SCC,Deadhorse Airport,70.1947,-148.465,65,m
+PASD,SDP,Sand Point Airport,55.3139,-160.5221,21,m
+PASI,SIT,Sitka Rocky Gutierrez Airport,57.0471,-135.362,21,m
+PASN,SNP,St Paul Island Airport,57.1663,-170.2226,63,m
+PATQ,ATK,Atqasuk Edward Burnell Sr Memorial Airport,70.467,-157.436,96,m
+PAUN,UNK,Unalakleet Airport,63.8884,-160.799,27,m
+PAVD,VDZ,Valdez Pioneer Field,61.1327,-146.2466,121,m
+PAWG,WRG,Wrangell Airport,56.4843,-132.37,49,m
+PAWI,AIN,Wainwright Airport,70.638,-159.995,41,m
+PAYA,YAK,Yakutat Airport,59.5087,-139.6604,33,m
+PFYU,FYU,Fort Yukon Airport,66.5717,-145.25,433,m
+PHHN,HNM,Hana Airport,20.7956,-156.014,78,m
+PHJH,JHM,Kapalua Airport,20.9629,-156.673,256,m
+PHKO,KOA,Ellison Onizuka Kona International Airport at Keāhole,19.7388,-156.0456,47,l
+PHLI,LIH,Lihue Airport,21.9744,-159.3371,153,l
+PHMK,MKK,Molokai Airport,21.1529,-157.096,454,m
+PHMU,MUE,Waimea Kohala Airport,20.0013,-155.668,2671,m
+PHNL,HNL,Daniel K. Inouye International Airport,21.3184,-157.9257,13,l
+PHNY,LNY,Lanai Airport,20.7857,-156.9513,1308,m
+PHOG,OGG,Kahului International Airport,20.8963,-156.4318,54,l
+PHTO,ITO,Hilo International Airport,19.7214,-155.0454,38,m
+PPIZ,PIZ,Point Lay LRRS Airport,69.7329,-163.005,22,m

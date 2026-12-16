@@ -1,0 +1,40 @@
+[package]
+name = "dispatch-server"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "dispatchd"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.105"
+arc-swap = "1.9.5"
+axum = { version = "0.8.9", features = ["ws"] }
+clap = { version = "4.6.10", features = ["derive", "env"] }
+dispatch-core = { version = "0.1.0", path = "../dispatch-core" }
+dispatch-feeds = { version = "0.1.0", path = "../dispatch-feeds" }
+flate2 = "1.1.11"
+futures = "0.3.34"
+metrics = "0.25.1"
+metrics-exporter-prometheus = "0.19.0"
+rmcp = { version = "3.15.0", features = ["server", "macros", "schemars", "transport-streamable-http-server"] }
+schemars = "1.2.3"
+serde = { version = "1.0.230", features = ["derive", "rc"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["full"] }
+tokio-tungstenite = "0.30.0"
+tokio-util = "0.7.20"
+tower-http = { version = "0.7.1", features = ["cors", "trace", "compression-gzip", "timeout"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter", "json"] }
+
+[dev-dependencies]
+reqwest = { version = "0.13.5", features = ["json"] }
+rmcp = { version = "3.15.0", features = ["client", "transport-streamable-http-client-reqwest"] }
+
+[lints]
+workspace = true
