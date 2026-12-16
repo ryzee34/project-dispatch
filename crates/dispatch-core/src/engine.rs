@@ -361,7 +361,7 @@ pub fn assess(ac: &Aircraft, idx: &HazardIndex, now: Timestamp, cfg: &EngineConf
                         "{name} is inside {} ({} {}) at {}",
                         h.label,
                         h.severity.as_str(),
-                        h.kind.as_str(),
+                        h.kind.words(),
                         flight_level(pt.alt_ft)
                     )
                 } else {
@@ -369,7 +369,7 @@ pub fn assess(ac: &Aircraft, idx: &HazardIndex, now: Timestamp, cfg: &EngineConf
                         "{name} reaches {} ({} {}) in {} min at {}",
                         h.label,
                         h.severity.as_str(),
-                        h.kind.as_str(),
+                        h.kind.words(),
                         pt.minute,
                         flight_level(pt.alt_ft)
                     )
@@ -456,7 +456,7 @@ pub fn assess(ac: &Aircraft, idx: &HazardIndex, now: Timestamp, cfg: &EngineConf
                 },
                 if count == 1 { "" } else { "s" },
                 sev.as_str(),
-                kind.as_str(),
+                kind.words(),
                 flight_level(pt.alt_ft)
             ),
             cause: AlertCause::Pireps {
