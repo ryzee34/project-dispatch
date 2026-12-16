@@ -12,14 +12,15 @@ use serde::Serialize;
 use serde_json::json;
 
 use crate::frame::{Frame, read_recording};
-use crate::ops::alert_view;
 
 #[derive(Serialize)]
 struct Keyframe {
     t: i64,
     /// Same compact rows as the live `traffic` message.
     flights: Vec<serde_json::Value>,
-    alerts: Vec<serde_json::Value>,
+    /// Indexes into the document's `alerts` table: most alerts are identical
+    /// from one keyframe to the next, so each distinct one is stored once.
+    alerts: Vec<usize>,
     /// Index into `weather`.
     weather: usize,
 }
@@ -39,6 +40,8 @@ pub fn run(recording: &Path, out: &Path, every_s: i64, max_frames: usize) -> any
     let mut weather_dirty = true;
     let mut idx = HazardIndex::default();
     let mut keyframes = Vec::new();
+    let mut alert_table: Vec<serde_json::Value> = Vec::new();
+    let mut alert_ids: HashMap<String, usize> = HashMap::new();
     let mut fi = 0;
     let mut t = t0 + every_s.min(60);
 
@@ -109,8 +112,16 @@ pub fn run(recording: &Path, out: &Path, every_s: i64, max_frames: usize) -> any
                 .iter()
                 .map(|a| {
                     let mut v = serde_json::to_value(a).unwrap_or_default();
-                    v["view"] = serde_json::to_value(alert_view(a, t)).unwrap_or_default();
-                    v
+                    for k in ["lat", "lon"] {
+                        if let Some(x) = v["entry"][k].as_f64() {
+                            v["entry"][k] = json!((x * 1e3).round() / 1e3);
+                        }
+                    }
+                    let key = v.to_string();
+                    *alert_ids.entry(key).or_insert_with(|| {
+                        alert_table.push(v);
+                        alert_table.len() - 1
+                    })
                 })
                 .collect(),
             weather: weather.len() - 1,
@@ -125,6 +136,7 @@ pub fn run(recording: &Path, out: &Path, every_s: i64, max_frames: usize) -> any
         "every_s": every_s,
         "horizon_min": cfg.horizon_min,
         "weather": weather,
+        "alerts": alert_table,
         "frames": keyframes,
     });
     if let Some(dir) = out.parent() {
