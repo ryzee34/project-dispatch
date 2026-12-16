@@ -449,7 +449,11 @@ pub fn assess(ac: &Aircraft, idx: &HazardIndex, now: Timestamp, cfg: &EngineConf
             entry_alt_ft: pt.alt_ft,
             summary: format!(
                 "{name} {} {count} pilot report{} of {} {} near {}{}",
-                if pt.minute == 0 { "is passing" } else { "passes" },
+                if pt.minute == 0 {
+                    "is passing"
+                } else {
+                    "passes"
+                },
                 if count == 1 { "" } else { "s" },
                 sev.as_str(),
                 kind.words(),
