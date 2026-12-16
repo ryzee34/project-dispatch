@@ -81,6 +81,7 @@ async fn client(socket: WebSocket, state: AppState) {
         "mode": store.mode,
         "version": env!("CARGO_PKG_VERSION"),
         "horizon_min": store.cfg.horizon_min,
+        "read_only": state.app.read_only,
     })
     .to_string();
     let mut initial = vec![Arc::from(hello)];

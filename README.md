@@ -76,6 +76,7 @@ the console in `web/` is react 19 with a canvas map on a lambert conformal conic
 - **every feed degrades on its own.** each upstream has its own breaker and rate limit. a 200 with an unparseable body counts as a failure. `/api/health` and the console's feed lights show ok / degraded / down from each feed's age and failure streak, and `/readyz` turns ready only once traffic and SIGMETs have both landed once.
 - **alerts are stable.** an alert clears only after 3 missed cycles, ETA jitter under 3 min doesn't count as an update, and an acknowledged alert reopens if it escalates.
 - **copy on write.** flights and alerts are shared as `Arc`s and the published view is swapped atomically (`arc-swap`), so readers never block the engine.
+- **safe to leave public.** there are no keys or personal data, only public feeds. the public deploy runs with `READ_ONLY=true`, so acknowledging alerts is refused over REST and the MCP ack tool isn't offered, and route scoring (the one CPU-heavy request) is capped at 2 at a time, turning extras away with a 503.
 - **tested end to end.** unit tests in each crate, parser tests against real responses captured from every feed (`fixtures/raw`), wiremock tests for retries and breakers, and e2e tests that boot the server on synthetic data and check REST, the websocket message order, deltas, acks, the client cap and the MCP tools through a real MCP client.
 
 ## claude as copilot

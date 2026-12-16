@@ -97,6 +97,9 @@ struct ServeArgs {
     public_hosts: String,
     #[arg(long, env = "MAX_WS_CLIENTS", default_value_t = 500)]
     max_ws_clients: usize,
+    /// Public demo: refuse alert acknowledgements over REST and MCP.
+    #[arg(long, env = "READ_ONLY")]
+    read_only: bool,
     /// Engine tick when no new data arrives, seconds.
     #[arg(long, env = "ENGINE_TICK_S", default_value_t = 5)]
     engine_tick_s: u64,
@@ -279,10 +282,7 @@ async fn serve(a: ServeArgs) -> anyhow::Result<()> {
         stop.clone(),
     ));
 
-    let app = ops::App {
-        store: store.clone(),
-        live,
-    };
+    let app = ops::App::new(store.clone(), live).read_only(a.read_only);
     let mut hosts = split_list(&a.public_hosts);
     if let Ok(h) = std::env::var("RENDER_EXTERNAL_HOSTNAME") {
         hosts.push(h);

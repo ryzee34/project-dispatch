@@ -106,7 +106,7 @@ export type Latency = {
 export type Mode = { kind: "live" } | { kind: "replay"; file: string; speed: number };
 
 export type ServerMessage =
-  | { type: "hello"; t: number; mode: Mode; version: string; horizon_min: number }
+  | { type: "hello"; t: number; mode: Mode; version: string; horizon_min: number; read_only?: boolean }
   | { type: "weather"; t: number; hazards: Hazard[]; pireps: Pirep[] }
   | { type: "traffic"; t: number; cycle: number; sent_ms: number; full: boolean; flights: Row[]; removed: string[] }
   | { type: "alerts"; t: number; alerts: ActiveAlert[] }

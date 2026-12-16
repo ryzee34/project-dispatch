@@ -156,7 +156,8 @@ export function AlertBoard({
                 ✓ {a.ack.by}
               </span>
             ) : (
-              live && (
+              live &&
+              !state.readOnly && (
                 <button
                   className="ack"
                   onClick={async (e) => {
@@ -333,7 +334,7 @@ export function RouteCheck({ state, onRoute }: { state: State; onRoute: (r: Rout
   );
 }
 
-export function Copilot() {
+export function Copilot({ readOnly }: { readOnly: boolean }) {
   const url = API_BASE ? `${API_BASE}/mcp` : `${window.location.origin}/mcp`;
   const cmd = `claude mcp add --transport http dispatch ${url}`;
   const [copied, setCopied] = useState(false);
@@ -371,8 +372,13 @@ export function Copilot() {
         <li>hazards_near</li>
         <li>airport_conditions</li>
         <li>advise_route</li>
-        <li>acknowledge_alert</li>
+        {!readOnly && <li>acknowledge_alert</li>}
       </ul>
+      {readOnly && (
+        <p className="dim small">
+          This public server is read-only, so acknowledge_alert is switched off. Run your own server to try it.
+        </p>
+      )}
     </section>
   );
 }

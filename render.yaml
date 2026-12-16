@@ -21,3 +21,6 @@ services:
         value: "1"
       - key: MAX_WS_CLIENTS
         value: "200"
+      # A public demo: anyone can read the board, nobody can acknowledge alerts.
+      - key: READ_ONLY
+        value: "true"
