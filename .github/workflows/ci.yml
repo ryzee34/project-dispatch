@@ -63,11 +63,11 @@ jobs:
       - uses: actions/checkout@v7
       - run: docker build -t dispatchd .
       - run: |
-          docker run -d --name d -p 8080:8080 dispatchd \
+          docker run -d --name dispatchd-smoke -p 8080:8080 dispatchd \
             sh -c 'dispatchd synth --out /tmp/s.ndjson.gz && dispatchd serve --replay /tmp/s.ndjson.gz'
           for i in $(seq 1 30); do
             curl -fsS localhost:8080/readyz && exit 0
             sleep 1
           done
-          docker logs d
+          docker logs dispatchd-smoke
           exit 1
